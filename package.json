@@ -12,9 +12,9 @@
     "fuseki:logs": "docker compose logs -f fuseki"
   },
   "devDependencies": {
-    "@types/node": "^24.10.1",
+    "@types/node": "^24.19.5",
     "typescript": "5.9.3",
-    "wrangler": "^4.59.1"
+    "wrangler": "^4.173.1"
   },
   "dependencies": {
     "@cloudflare/containers": "^0.0.30",
